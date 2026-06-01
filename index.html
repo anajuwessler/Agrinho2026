@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Agroforte - Futuro Sustentável: Equilíbrio entre produção e consumo para enfrentar mudanças climáticas">
+    <title>Agroforte - Futuro Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navegação -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="logo">
+                <span class="logo-icon">🌱</span>
+                <h1>Agroforte</h1>
+            </div>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#inicio" class="nav-link">Início</a></li>
+                <li><a href="#agroforte" class="nav-link">Agroforte</a></li>
+                <li><a href="#desafios" class="nav-link">Desafios</a></li>
+                <li><a href="#solucoes" class="nav-link">Soluções</a></li>
+                <li><a href="#dados" class="nav-link">Dados</a></li>
+                <li><a href="#contato" class="nav-link">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <h2 class="hero-title">Agroforte: Plantando o Futuro Sustentável</h2>
+            <p class="hero-subtitle">Equilibrando produção e consumo consciente para enfrentar as mudanças climáticas</p>
+            <button class="cta-button" onclick="document.getElementById('agroforte').scrollIntoView({behavior: 'smooth'})">
+                Saiba Mais
+            </button>
+        </div>
+        <div class="hero-image">
+            <div class="climate-icon">🌍</div>
+        </div>
+    </section>
+
+    <!-- Sobre Agroforte -->
+    <section class="agroforte" id="agroforte">
+        <div class="container">
+            <h2 class="section-title">O que é Agroforte?</h2>
+            <div class="agroforte-grid">
+                <div class="card">
+                    <div class="card-icon">🌾</div>
+                    <h3>Produção Sustentável</h3>
+                    <p>Práticas agrícolas que respeitam o meio ambiente, reduzindo emissões de carbono e preservando recursos naturais para futuras gerações.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">♻️</div>
+                    <h3>Economia Circular</h3>
+                    <p>Sistema onde resíduos se transformam em recursos, minimizando o desperdício e criando ciclos produtivos sustentáveis.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🤝</div>
+                    <h3>Consumo Consciente</h3>
+                    <p>Escolhas informadas que consideram o impacto ambiental, social e econômico de cada produto consumido.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🌿</div>
+                    <h3>Biodiversidade</h3>
+                    <p>Preservação e valorização da diversidade de plantas, animais e ecossistemas essenciais para a saúde do planeta.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mudanças Climáticas -->
+    <section class="desafios" id="desafios">
+        <div class="container">
+            <h2 class="section-title">Os Desafios das Mudanças Climáticas</h2>
+            <p class="section-subtitle">A agricultura é responsável por ~24% das emissões globais, mas também é essencial para alimentar o mundo</p>
+            
+            <div class="challenges-grid">
+                <div class="challenge-item">
+                    <h3>🌡️ Aumento de Temperatura</h3>
+                    <p>Alterações nas épocas de plantio e colheita, afetando a produtividade agrícola global</p>
+                    <div class="impact-badge">Alto Impacto</div>
+                </div>
+                <div class="challenge-item">
+                    <h3>💧 Escassez de Água</h3>
+                    <p>Mudanças nos padrões de chuva comprometem a irrigação e disponibilidade hídrica</p>
+                    <div class="impact-badge">Alto Impacto</div>
+                </div>
+                <div class="challenge-item">
+                    <h3>🌪️ Eventos Extremos</h3>
+                    <p>Tempestades, secas e inundações mais intensas destroem plantações e infraestruturas</p>
+                    <div class="impact-badge">Alto Impacto</div>
+                </div>
+                <div class="challenge-item">
+                    <h3>🦗 Desequilíbrio Ecológico</h3>
+                    <p>Perda de polinizadores e pestes em expansão afetam a sustentabilidade agrícola</p>
+                    <div class="impact-badge">Médio Impacto</div>
+                </div>
+                <div class="challenge-item">
+                    <h3>🌍 Desertificação</h3>
+                    <p>Erosão do solo e perda de fertilidade reduzem terras cultiváveis disponíveis</p>
+                    <div class="impact-badge">Alto Impacto</div>
+                </div>
+                <div class="challenge-item">
+                    <h3>📉 Insegurança Alimentar</h3>
+                    <p>Redução na produção de alimentos ameaça a segurança alimentar global</p>
+                    <div class="impact-badge">Crítico</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Soluções Sustentáveis -->
+    <section class="solucoes" id="solucoes">
+        <div class="container">
+            <h2 class="section-title">Soluções Sustentáveis</h2>
+            <p class="section-subtitle">Estratégias inovadoras para uma agricultura resiliente e produtiva</p>
+            
+            <div class="solucoes-container">
+                <div class="solucao-card">
+                    <div class="solucao-number">1</div>
+                    <h3>Agroecologia</h3>
+                    <p>Integração de conhecimentos tradicionais com práticas modernas, promovendo ecossistemas equilibrados e produtivos sem dependência de insumos químicos.</p>
+                    <div class="solucao-exemplo">✓ Rotação de culturas ✓ Compostagem ✓ Controle biológico</div>
+                </div>
+
+                <div class="solucao-card">
+                    <div class="solucao-number">2</div>
+                    <h3>Agricultura de Precisão</h3>
+                    <p>Uso de tecnologia (drones, sensores, IA) para otimizar recursos, reduzir desperdícios e aumentar produtividade com menor impacto ambiental.</p>
+                    <div class="solucao-exemplo">✓ Monitoramento em tempo real ✓ Irrigação inteligente ✓ Análise de dados</div>
+                </div>
+
+                <div class="solucao-card">
+                    <div class="solucao-number">3</div>
+                    <h3>Sistemas Agroflorestais</h3>
+                    <p>Combinação de árvores, cultivos agrícolas e criação animal em um mesmo espaço, aumentando produtividade e captura de carbono.</p>
+                    <div class="solucao-exemplo">✓ Fixação de nitrogênio ✓ Biodiversidade ✓ Sequestro de carbono</div>
+                </div>
+
+                <div class="solucao-card">
+                    <div class="solucao-number">4</div>
+                    <h3>Energias Renováveis</h3>
+                    <p>Transição para fontes limpas de energia na produção agrícola, reduzindo emissões e custos operacionais a longo prazo.</p>
+                    <div class="solucao-exemplo">✓ Energia solar ✓ Biogás ✓ Eólica pequena escala</div>
+                </div>
+
+                <div class="solucao-card">
+                    <div class="solucao-number">5</div>
+                    <h3>Conservação do Solo</h3>
+                    <p>Práticas que preservam e regeneram o solo, aumentando sua capacidade de absorver carbono e reter água.</p>
+                    <div class="solucao-exemplo">✓ Plantio direto ✓ Cobertura vegetal ✓ Terraços</div>
+                </div>
+
+                <div class="solucao-card">
+                    <div class="solucao-number">6</div>
+                    <h3>Cadeia Sustentável</h3>
+                    <p>Rastreabilidade de produtos do campo à mesa, permitindo consumo consciente e recompensando produtores sustentáveis.</p>
+                    <div class="solucao-exemplo">✓ Certificações ✓ Comercio justo ✓ Blockchain</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dados e Estatísticas -->
+    <section class="dados" id="dados">
+        <div class="container">
+            <h2 class="section-title">Dados e Estatísticas</h2>
+            <p class="section-subtitle">Números que mostram a urgência e o potencial de transformação</p>
+            
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <div class="stat-number">40%</div>
+                    <div class="stat-label">da população depende<br>da agricultura</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">24%</div>
+                    <div class="stat-label">das emissões globais<br>vêm da agricultura</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">2°C</div>
+                    <div class="stat-label">aumento de temperatura<br>até 2100</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">30%</div>
+                    <div class="stat-label">redução de rendimento<br>agrícola sem ação</div>
+                </div>
+            </div>
+
+            <div class="insight-box">
+                <h3>💡 Insight Importante</h3>
+                <p>Agricultura sustentável pode <strong>sequestrar até 5,5 bilhões de toneladas de CO₂</strong> anualmente, ajudando a limitar o aquecimento global enquanto alimenta a população.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Plano de Ação -->
+    <section class="acoes" id="acoes">
+        <div class="container">
+            <h2 class="section-title">O Que Você Pode Fazer?</h2>
+            
+            <div class="acoes-grid">
+                <div class="acao-item">
+                    <div class="acao-numero">🥬</div>
+                    <h3>Consumidor</h3>
+                    <ul class="acao-lista">
+                        <li>Escolha alimentos orgânicos e locais</li>
+                        <li>Reduza consumo de carne vermelha</li>
+                        <li>Prefira pequenos produtores</li>
+                        <li>Evite alimentos processados</li>
+                    </ul>
+                </div>
+
+                <div class="acao-item">
+                    <div class="acao-numero">🚜</div>
+                    <h3>Produtor</h3>
+                    <ul class="acao-lista">
+                        <li>Adote práticas agroecológicas</li>
+                        <li>Invista em tecnologia sustentável</li>
+                        <li>Diversifique cultivos</li>
+                        <li>Preserve áreas de vegetação nativa</li>
+                    </ul>
+                </div>
+
+                <div class="acao-item">
+                    <div class="acao-numero">🌍</div>
+                    <h3>Governante</h3>
+                    <ul class="acao-lista">
+                        <li>Incentive agricultura sustentável</li>
+                        <li>Proteja florestas e recursos hídricos</li>
+                        <li>Eduque sobre consumo consciente</li>
+                        <li>Promova parcerias público-privadas</li>
+                    </ul>
+                </div>
+
+                <div class="acao-item">
+                    <div class="acao-numero">🎓</div>
+                    <h3>Educador</h3>
+                    <ul class="acao-lista">
+                        <li>Ensine sustentabilidade nas escolas</li>
+                        <li>Promova hortas escolares</li>
+                        <li>Conscientize sobre clima</li>
+                        <li>Inspir ação jovem</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="contato" id="contato">
+        <div class="container">
+            <h2 class="section-title">Junte-se ao Movimento Agroforte</h2>
+            <p class="section-subtitle">Vamos construir um futuro mais sustentável juntos</p>
+            
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <input type="text" placeholder="Seu Nome" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Seu Email" required>
+                </div>
+                <div class="form-group">
+                    <select required>
+                        <option value="">Selecione seu perfil</option>
+                        <option value="produtor">Produtor Agrícola</option>
+                        <option value="consumidor">Consumidor Consciente</option>
+                        <option value="pesquisador">Pesquisador</option>
+                        <option value="outro">Outro</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Sua mensagem..." rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-button">Enviar Mensagem</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Agroforte</h4>
+                    <p>Plantando o futuro sustentável, equilibrando produção e consumo para um planeta mais forte.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#agroforte">Sobre</a></li>
+                        <li><a href="#solucoes">Soluções</a></li>
+                        <li><a href="#dados">Dados</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Redes Sociais</h4>
+                    <ul class="social-links">
+                        <li><a href="#">📘 Facebook</a></li>
+                        <li><a href="#">🐦 Twitter</a></li>
+                        <li><a href="#">📷 Instagram</a></li>
+                        <li><a href="#">🎥 YouTube</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Agroforte. Cultivando um futuro sustentável. 🌱</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
