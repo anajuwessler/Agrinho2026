@@ -307,7 +307,7 @@ section {
 .impact-badge {
     display: inline-block;
     padding: 5px 12px;
-    background: var(--warning-color);
+    background: var(--secondary-color);
     color: white;
     border-radius: 20px;
     font-size: 0.9rem;
@@ -315,11 +315,11 @@ section {
 }
 
 .impact-badge.alto {
-    background: var(--warning-color);
+    background: var(--secondary-color);
 }
 
 .impact-badge.critico {
-    background: #c0392b;
+    background: #0f5f59;
 }
 
 /* ========== SOLUÇÕES SECTION ========== */
