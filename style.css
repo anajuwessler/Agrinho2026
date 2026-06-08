@@ -5,16 +5,16 @@
 }
 
 :root {
-    --primary-color: #2d7a3e;
-    --secondary-color: #8b6f47;
-    --accent-color: #e8b74a;
-    --text-dark: #1a1a1a;
-    --text-light: #4a4a4a;
-    --bg-light: #f5f9f7;
-    --bg-dark: #1a2f24;
-    --border-color: #d0d0d0;
-    --success-color: #27ae60;
-    --warning-color: #e74c3c;
+    --primary-color: #1b7c9b;
+    --secondary-color: #2f9e73;
+    --accent-color: #57c0b9;
+    --text-dark: #0f2f3f;
+    --text-light: #4a6b7d;
+    --bg-light: #eef8fb;
+    --bg-dark: #082535;
+    --border-color: #a8cfd7;
+    --success-color: #2ecc71;
+    --warning-color: #16a085;
     --shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
     --shadow-lg: 0 8px 25px rgba(0, 0, 0, 0.15);
 }
@@ -27,7 +27,7 @@ body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     color: var(--text-dark);
     line-height: 1.6;
-    background-color: #fff;
+    background-color: var(--bg-light);
 }
 
 .container {
@@ -38,7 +38,7 @@ body {
 
 /* ========== NAVEGAÇÃO ========== */
 .navbar {
-    background: linear-gradient(135deg, var(--primary-color) 0%, var(--bg-dark) 100%);
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
     color: white;
     padding: 0;
     position: sticky;
@@ -122,7 +122,7 @@ body {
     align-items: center;
     gap: 40px;
     padding: 80px 20px;
-    background: linear-gradient(135deg, var(--bg-light) 0%, rgba(45, 122, 62, 0.05) 100%);
+    background: linear-gradient(135deg, rgba(88, 182, 220, 0.12) 0%, rgba(95, 178, 140, 0.12) 100%);
     min-height: 600px;
 }
 
@@ -269,7 +269,7 @@ section {
 
 /* ========== DESAFIOS SECTION ========== */
 .desafios {
-    background: linear-gradient(135deg, rgba(232, 183, 74, 0.05), rgba(45, 122, 62, 0.05));
+    background: linear-gradient(135deg, rgba(88, 182, 220, 0.08), rgba(47, 158, 115, 0.08));
 }
 
 .challenges-grid {
@@ -283,7 +283,7 @@ section {
     background: white;
     padding: 25px;
     border-radius: 12px;
-    border-left: 5px solid var(--warning-color);
+    border-left: 5px solid var(--secondary-color);
     box-shadow: var(--shadow);
     transition: all 0.3s ease;
 }
@@ -335,7 +335,7 @@ section {
 }
 
 .solucao-card {
-    background: linear-gradient(135deg, var(--bg-light), white);
+    background: linear-gradient(135deg, rgba(88, 182, 220, 0.1), white);
     padding: 30px;
     border-radius: 15px;
     box-shadow: var(--shadow);
@@ -355,7 +355,7 @@ section {
     justify-content: center;
     width: 50px;
     height: 50px;
-    background: var(--accent-color);
+    background: var(--secondary-color);
     color: white;
     border-radius: 50%;
     font-size: 1.5rem;
@@ -387,7 +387,7 @@ section {
 
 /* ========== DADOS SECTION ========== */
 .dados {
-    background: linear-gradient(135deg, var(--primary-color), var(--bg-dark));
+    background: linear-gradient(135deg, rgba(27, 124, 155, 0.95), rgba(8, 37, 53, 0.95));
     color: white;
 }
 
@@ -424,7 +424,7 @@ section {
 .stat-number {
     font-size: 3.5rem;
     font-weight: bold;
-    color: var(--accent-color);
+    color: #7fd8dc;
     margin-bottom: 10px;
 }
 
@@ -438,13 +438,13 @@ section {
     background: rgba(255, 255, 255, 0.15);
     padding: 30px;
     border-radius: 15px;
-    border-left: 5px solid var(--accent-color);
+    border-left: 5px solid var(--secondary-color);
     margin-top: 40px;
     backdrop-filter: blur(10px);
 }
 
 .insight-box h3 {
-    color: var(--accent-color);
+    color: var(--secondary-color);
     margin-bottom: 15px;
     font-size: 1.3rem;
 }
@@ -515,7 +515,7 @@ section {
 
 /* ========== CONTATO SECTION ========== */
 .contato {
-    background: linear-gradient(135deg, rgba(45, 122, 62, 0.95), rgba(139, 111, 71, 0.95));
+    background: linear-gradient(135deg, rgba(27, 124, 155, 0.95), rgba(47, 158, 115, 0.95));
     color: white;
 }
 
@@ -558,9 +558,9 @@ section {
 .contact-form select:focus,
 .contact-form textarea:focus {
     outline: none;
-    border-color: var(--accent-color);
+    border-color: var(--secondary-color);
     background: white;
-    box-shadow: 0 0 10px rgba(232, 183, 74, 0.3);
+    box-shadow: 0 0 10px rgba(87, 192, 185, 0.3);
 }
 
 .contact-form textarea {
@@ -571,8 +571,8 @@ section {
 .submit-button {
     width: 100%;
     padding: 15px;
-    background: var(--accent-color);
-    color: var(--text-dark);
+    background: var(--secondary-color);
+    color: white;
     border: none;
     border-radius: 8px;
     font-size: 1.1rem;
@@ -582,7 +582,7 @@ section {
 }
 
 .submit-button:hover {
-    background: #d4a345;
+    background: #1b7c9b;
     transform: translateY(-2px);
     box-shadow: var(--shadow-lg);
 }
