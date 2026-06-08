@@ -97,9 +97,26 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .nav-menu {
-    display: flex;
+    display: none;
     list-style: none;
-    gap: 30px;
+    flex-direction: column;
+    gap: 16px;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: rgba(11, 61, 145, 0.95);
+    padding: 20px;
+    box-shadow: var(--shadow);
+    z-index: 999;
+}
+
+.nav-menu.active {
+    display: flex;
+}
+
+.nav-menu li {
+    margin: 0;
 }
 
 .nav-link {
@@ -108,6 +125,8 @@ h1, h2, h3, h4, h5, h6 {
     font-weight: 500;
     transition: all 0.3s ease;
     position: relative;
+    display: block;
+    padding: 10px 0;
 }
 
 .nav-link:hover {
@@ -130,42 +149,56 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .menu-toggle {
-    display: none;
+    display: block;
     background: none;
     border: none;
     color: white;
-    font-size: 1.5rem;
+    font-size: 1.8rem;
     cursor: pointer;
 }
 
 /* ========== HERO SECTION ========== */
 .hero {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
+    display: flex;
+    flex-direction: column;
     align-items: center;
-    gap: 40px;
-    padding: 80px 20px;
+    text-align: center;
+    gap: 30px;
+    padding: 60px 16px;
     background: linear-gradient(135deg, rgba(11, 61, 145, 0.12) 0%, rgba(230, 126, 34, 0.08) 100%);
-    min-height: 600px;
+    min-height: auto;
 }
 
 .hero-content {
     animation: slideInLeft 0.8s ease-out;
+    width: 100%;
 }
 
 .hero-title {
     font-family: var(--font-heading);
-    font-size: 3rem;
+    font-size: 2.2rem;
     color: var(--primary-color);
-    margin-bottom: 20px;
+    margin-bottom: 18px;
     line-height: 1.2;
 }
 
 .hero-subtitle {
-    font-size: 1.3rem;
+    font-size: 1.05rem;
     color: var(--text-muted);
-    margin-bottom: 30px;
-    max-width: 500px;
+    margin-bottom: 24px;
+    max-width: 100%;
+}
+
+.hero-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.climate-icon {
+    font-size: 140px;
+    animation: float 3s ease-in-out infinite;
 }
 
 .cta-button {
@@ -668,102 +701,119 @@ section {
 }
 
 /* ========== RESPONSIVIDADE ========== */
-@media (max-width: 768px) {
+@media (min-width: 768px) {
     .hero {
-        grid-template-columns: 1fr;
-        padding: 60px 20px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        text-align: left;
+        align-items: center;
+        padding: 80px 24px;
+        min-height: 600px;
+    }
+
+    .hero-content {
+        width: auto;
+        align-self: center;
     }
 
     .hero-title {
-        font-size: 2rem;
+        font-size: 3rem;
     }
 
     .hero-subtitle {
-        font-size: 1.1rem;
+        font-size: 1.2rem;
+        max-width: 500px;
     }
 
     .climate-icon {
-        font-size: 150px;
+        font-size: 180px;
     }
 
     .nav-menu {
-        gap: 15px;
-    }
-
-    .menu-toggle {
-        display: block;
-    }
-
-    .nav-menu {
-        display: none;
-    }
-
-    .nav-menu.active {
         display: flex;
-        flex-direction: column;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        right: 0;
-        background: var(--primary-color);
-        padding: 20px;
-        box-shadow: var(--shadow);
+        flex-direction: row;
+        position: static;
+        background: transparent;
+        padding: 0;
+        gap: 30px;
+        box-shadow: none;
+        width: auto;
     }
 
-    .nav-menu.active li {
-        margin: 10px 0;
-    }
-
-    .section-title {
-        font-size: 2rem;
-    }
-
-    .solucoes-container,
-    .agroforte-grid,
-    .challenges-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .stats-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .contact-form {
-        padding: 25px;
-    }
-}
-
-@media (max-width: 480px) {
-    .hero-title {
-        font-size: 1.5rem;
-    }
-
-    .hero-subtitle {
-        font-size: 1rem;
-    }
-
-    .climate-icon {
-        font-size: 100px;
-    }
-
-    .section-title {
-        font-size: 1.5rem;
-    }
-
-    .stat-number {
-        font-size: 2.5rem;
-    }
-
-    .stats-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .logo h1 {
-        font-size: 1.3rem;
+    .nav-menu li {
+        margin: 0;
     }
 
     .nav-link {
-        font-size: 0.9rem;
+        padding: 0;
+    }
+
+    .menu-toggle {
+        display: none;
+    }
+
+    .section-title {
+        font-size: 2.5rem;
+    }
+
+    .agroforte-grid,
+    .challenges-grid,
+    .solucoes-container,
+    .acoes-grid {
+        grid-template-columns: repeat(2, minmax(250px, 1fr));
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, minmax(200px, 1fr));
+    }
+
+    .footer-content {
+        grid-template-columns: repeat(2, minmax(250px, 1fr));
+    }
+
+    .contact-form {
+        padding: 35px;
+    }
+}
+
+@media (min-width: 1024px) {
+    .hero-title {
+        font-size: 3.6rem;
+    }
+
+    .climate-icon {
+        font-size: 220px;
+    }
+
+    .section-title {
+        font-size: 3rem;
+    }
+
+    .agroforte-grid,
+    .challenges-grid {
+        grid-template-columns: repeat(3, minmax(280px, 1fr));
+    }
+
+    .solucoes-container,
+    .acoes-grid {
+        grid-template-columns: repeat(3, minmax(300px, 1fr));
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(4, minmax(180px, 1fr));
+    }
+
+    .footer-content {
+        grid-template-columns: repeat(3, minmax(250px, 1fr));
+    }
+
+    .contact-form {
+        max-width: 520px;
+        padding: 40px;
+    }
+
+    section {
+        padding: 80px 24px;
     }
 }
 
