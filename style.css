@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&family=Roboto:wght@400;500;700&display=swap');
+
 * {
     margin: 0;
     padding: 0;
@@ -5,18 +7,35 @@
 }
 
 :root {
-    --primary-color: #1b7c9b;
-    --secondary-color: #2f9e73;
-    --accent-color: #57c0b9;
-    --text-dark: #0f2f3f;
-    --text-light: #4a6b7d;
-    --bg-light: #eef8fb;
-    --bg-dark: #082535;
-    --border-color: #a8cfd7;
-    --success-color: #2ecc71;
-    --warning-color: #16a085;
-    --shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
-    --shadow-lg: 0 8px 25px rgba(0, 0, 0, 0.15);
+    --color-bg: #F5F7FA;
+    --color-surface: #FFFFFF;
+    --color-primary: #0B3D91;
+    --color-secondary: #1765C1;
+    --color-accent: #E67E22;
+    --color-text: #27374D;
+    --color-muted: #546E7A;
+    --color-border: #D8E1E8;
+    --color-on-primary: #FFFFFF;
+
+    --primary-color: var(--color-primary);
+    --secondary-color: var(--color-secondary);
+    --accent-color: var(--color-accent);
+    --text-dark: var(--color-text);
+    --text-light: var(--color-muted);
+    --bg-light: var(--color-bg);
+    --bg-dark: #0A1732;
+    --border-color: var(--color-border);
+    --success-color: #27ae60;
+    --warning-color: #f39c12;
+
+    --font-heading: 'Inter', sans-serif;
+    --font-body: 'Roboto', sans-serif;
+    --text-muted: var(--color-muted);
+
+    --radius: 16px;
+    --shadow: 0 14px 40px rgba(15, 23, 42, 0.08);
+    --shadow-lg: 0 18px 55px rgba(15, 23, 42, 0.12);
+    --transition: 0.25s ease;
 }
 
 html {
@@ -24,10 +43,14 @@ html {
 }
 
 body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: var(--font-body);
     color: var(--text-dark);
     line-height: 1.6;
     background-color: var(--bg-light);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
 }
 
 .container {
@@ -122,7 +145,7 @@ body {
     align-items: center;
     gap: 40px;
     padding: 80px 20px;
-    background: linear-gradient(135deg, rgba(88, 182, 220, 0.12) 0%, rgba(95, 178, 140, 0.12) 100%);
+    background: linear-gradient(135deg, rgba(11, 61, 145, 0.12) 0%, rgba(230, 126, 34, 0.08) 100%);
     min-height: 600px;
 }
 
@@ -131,6 +154,7 @@ body {
 }
 
 .hero-title {
+    font-family: var(--font-heading);
     font-size: 3rem;
     color: var(--primary-color);
     margin-bottom: 20px;
@@ -139,7 +163,7 @@ body {
 
 .hero-subtitle {
     font-size: 1.3rem;
-    color: var(--text-light);
+    color: var(--text-muted);
     margin-bottom: 30px;
     max-width: 500px;
 }
@@ -307,7 +331,7 @@ section {
 .impact-badge {
     display: inline-block;
     padding: 5px 12px;
-    background: var(--secondary-color);
+    background: var(--accent-color);
     color: white;
     border-radius: 20px;
     font-size: 0.9rem;
@@ -315,11 +339,11 @@ section {
 }
 
 .impact-badge.alto {
-    background: var(--secondary-color);
+    background: var(--accent-color);
 }
 
 .impact-badge.critico {
-    background: #0f5f59;
+    background: #b74707;
 }
 
 /* ========== SOLUÇÕES SECTION ========== */
@@ -387,7 +411,7 @@ section {
 
 /* ========== DADOS SECTION ========== */
 .dados {
-    background: linear-gradient(135deg, rgba(27, 124, 155, 0.95), rgba(8, 37, 53, 0.95));
+    background: linear-gradient(135deg, rgba(11, 61, 145, 0.95), rgba(23, 93, 181, 0.95));
     color: white;
 }
 
@@ -424,7 +448,7 @@ section {
 .stat-number {
     font-size: 3.5rem;
     font-weight: bold;
-    color: #7fd8dc;
+    color: var(--secondary-color);
     margin-bottom: 10px;
 }
 
@@ -515,7 +539,7 @@ section {
 
 /* ========== CONTATO SECTION ========== */
 .contato {
-    background: linear-gradient(135deg, rgba(27, 124, 155, 0.95), rgba(47, 158, 115, 0.95));
+    background: linear-gradient(135deg, rgba(11, 61, 145, 0.95), rgba(230, 126, 34, 0.95));
     color: white;
 }
 
@@ -571,8 +595,8 @@ section {
 .submit-button {
     width: 100%;
     padding: 15px;
-    background: var(--secondary-color);
-    color: white;
+    background: var(--accent-color);
+    color: var(--color-on-primary);
     border: none;
     border-radius: 8px;
     font-size: 1.1rem;
@@ -582,7 +606,7 @@ section {
 }
 
 .submit-button:hover {
-    background: #1b7c9b;
+    background: #cf6c1c;
     transform: translateY(-2px);
     box-shadow: var(--shadow-lg);
 }
